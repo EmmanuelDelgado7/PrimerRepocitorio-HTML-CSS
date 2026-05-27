@@ -1,0 +1,18 @@
+li {
+    background-color: #be141477;
+}
+
+
+/* selector clase   especificidad media */
+
+
+sobremi {
+    background-color: #54199d77;
+}
+
+
+/* selector id   especificidad alta */
+
+texto {
+    font-size:100px;
+}
